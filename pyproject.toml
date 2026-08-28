@@ -1,0 +1,18 @@
+[project]
+name = "csv-para-xlsx"
+version = "0.1.0"
+description = "Converte extrato CSV do Nubank para XLSX, separando gastos por pessoa"
+requires-python = ">=3.9"
+dependencies = [
+    "openpyxl>=3.1",
+]
+
+[project.scripts]
+csv-para-xlsx = "csv_para_xlsx:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
